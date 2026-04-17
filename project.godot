@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="PackerMan"
+config/name="PackerMan: Tree of Might"
 run/main_scene="uid://cdsqaunc1scga"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
